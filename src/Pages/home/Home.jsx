@@ -1,10 +1,8 @@
 import { Container, Row, Col } from "react-bootstrap";
 import MyNavbar from "../../components/navbar/Navbar";
-import HeroImg from "../../assets/images/heroImg.svg";
-import Img from "../../assets/images/library2.svg";
+import Img from "../../assets/images/programming.svg";
 import CourseItem from "../../components/course/CourseItem";
 import { courseData } from "../../data";
-
 import { useState } from "react";
 import Footer from "../../components/footer/Footer";
 
@@ -33,7 +31,7 @@ function Home() {
             </p>
           </Col>
           <Col lg={6} className="py-4">
-            <img src={HeroImg} alt="Img" className="img-fluid" />
+            <img src={Img} alt="Img" className="img-fluid" />
           </Col>
         </Row>
         <Row className="my-5">
