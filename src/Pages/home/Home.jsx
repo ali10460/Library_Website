@@ -14,7 +14,7 @@ function Home() {
       <Container>
         <Row className="align-items-center ">
           <Col lg={6}>
-            <h2>گالری ما</h2>
+            <h2 className="mx-3">گالری ما</h2>
             <p style={{ textAlign: "justify" }} className="px-3">
               اگر شما یک طراح هستین و یا با طراحی های گرافیکی سروکار دارید به
               متن های برخورده اید که با نام لورم ایپسوم شناخته می‌شوند. لورم

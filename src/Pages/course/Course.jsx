@@ -11,11 +11,11 @@ function Course() {
     <>
       <MyNavbar />
       <Container>
-        <Row className="my-5">
+        <Row className="my-5" style={{ alignItems: "center" }}>
           <Col>
             <img src={courseinfo.img} />
           </Col>
-          <Col>
+          <Col className="py-3">
             <h2 style={{ fontFamily: "Lalezar" }}>{courseinfo.title}</h2>
             <p>مدرس: {courseinfo.teacher} </p>
             <p>

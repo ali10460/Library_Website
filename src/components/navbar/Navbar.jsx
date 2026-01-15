@@ -18,7 +18,10 @@ function MyNavbar() {
       className="mb-3"
     >
       <Container>
-        <Navbar.Brand href="#">
+        <Navbar.Brand
+          href="#"
+          style={{ fontFamily: "lalezar", fontSize: "25px" }}
+        >
           کتابخانه الفبای پارسی
           <i className="fa-solid fa-book-open"></i>
         </Navbar.Brand>

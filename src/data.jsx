@@ -11,7 +11,7 @@ export let courseData = [
     title: "دوره آموزشی نکست",
     text: "دوره آموزشی نکست جی اس از مقدماتی تا پیشرفته",
     img: "https://next1code.ir/wp-content/uploads/2024/01/nextjs1-course-cover-500x286.jpg",
-    teacher: "خانم شریفی",
+    teacher: "خانم سحر میرزایی",
   },
   {
     id: 3,
@@ -23,7 +23,7 @@ export let courseData = [
   {
     id: 4,
     title: "دوره آموزشی گیت و گیت هاب",
-    text: "گه دوره js رو بخری npm و regex رو هدیه میگیری",
+    text: "اگه دوره js رو بخری npm و regex رو هدیه میگیری",
     img: "https://next1code.ir/wp-content/uploads/2023/11/github2-course-cover-500x286.jpg",
     teacher: "نماینده",
   },
