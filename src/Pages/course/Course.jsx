@@ -1,7 +1,8 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import MyNavbar from "../../components/navbar/Navbar";
 import { courseData } from "../../data";
 import { Container, Row, Col } from "react-bootstrap";
+import "./Course.css";
 
 function Course() {
   const courseId = useParams().courseId;
@@ -34,6 +35,9 @@ function Course() {
               نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل
               دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
             </p>
+            <Link to="/" className="btn btn-primary">
+              بازگشت به صفحه اصلی
+            </Link>
           </Col>
         </Row>
       </Container>

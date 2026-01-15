@@ -3,8 +3,10 @@ import MyNavbar from "../../components/navbar/Navbar";
 function Panel() {
   return (
     <>
-      <MyNavbar />
-      <h1>Panel page</h1>
+      <div>
+        <MyNavbar />
+        <h1>Panel page</h1>
+      </div>
     </>
   );
 }

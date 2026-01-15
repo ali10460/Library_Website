@@ -1,7 +1,7 @@
-import { Link, Outlet, Route, Routes } from "react-router-dom";
+import { Link, Outlet } from "react-router-dom";
 import MyNavbar from "../../components/navbar/Navbar";
 import "./Article.css";
-import { Container } from "react-bootstrap";
+
 function Article() {
   return (
     <>
