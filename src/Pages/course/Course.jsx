@@ -7,7 +7,7 @@ import "./Course.css";
 function Course() {
   const courseId = useParams().courseId;
   const courseinfo = courseData.find((course) => course.id == courseId);
-  console.log(courseinfo);
+
   return (
     <>
       <MyNavbar />

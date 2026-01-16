@@ -4,8 +4,18 @@ import Navbar from "react-bootstrap/Navbar";
 import Offcanvas from "react-bootstrap/Offcanvas";
 import { Link, NavLink } from "react-router-dom";
 import "./Navbar.css";
+import { useState } from "react";
+import { isLogin } from "../../utils";
 
 function MyNavbar() {
+  const [loginStatus, setLoginStatus] = useState(isLogin() ? "خروج" : "ورود");
+
+  const logoutHandler = () => {
+    document.cookie =
+      "username=admin; expires=Thu, 18 Dec 2020 12:00:00 UTC; path=/";
+    setLoginStatus("ورود");
+  };
+
   let activeStyle = {
     borderBottom: "2px solid black",
   };
@@ -67,13 +77,25 @@ function MyNavbar() {
               >
                 پنل
               </NavLink>
-              <NavLink
-                to="/login"
-                style={({ isActive }) => (isActive ? activeStyle : null)}
-                className="nav-link"
-              >
-                ورود
-              </NavLink>
+
+              {isLogin() ? (
+                <NavLink
+                  to="/login"
+                  onClick={logoutHandler}
+                  style={({ isActive }) => (isActive ? activeStyle : null)}
+                  className="nav-link"
+                >
+                  {loginStatus}
+                </NavLink>
+              ) : (
+                <NavLink
+                  to="/login"
+                  style={({ isActive }) => (isActive ? activeStyle : null)}
+                  className="nav-link"
+                >
+                  {loginStatus}
+                </NavLink>
+              )}
             </Nav>
           </Offcanvas.Body>
         </Navbar.Offcanvas>
